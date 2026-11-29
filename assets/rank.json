@@ -1,17 +1,8 @@
 {
-  "updatedAt": "2026-11-28T21:31:25.294Z",
+  "updatedAt": "2026-11-29T02:47:42.214Z",
   "riotId": "Antimon#tilt",
   "platform": "tr1",
   "queues": {
-    "flex": {
-      "tier": "GRANDMASTER",
-      "division": "I",
-      "lp": 1293,
-      "wins": 133,
-      "losses": 101,
-      "winrate": 57,
-      "hotStreak": false
-    },
     "solo": {
       "tier": "MASTER",
       "division": "I",
@@ -19,6 +10,15 @@
       "wins": 250,
       "losses": 227,
       "winrate": 52,
+      "hotStreak": false
+    },
+    "flex": {
+      "tier": "GRANDMASTER",
+      "division": "I",
+      "lp": 1293,
+      "wins": 133,
+      "losses": 101,
+      "winrate": 57,
       "hotStreak": false
     }
   },
