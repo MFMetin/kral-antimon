@@ -1,8 +1,17 @@
 {
-  "updatedAt": "2026-11-29T11:28:58.997Z",
+  "updatedAt": "2026-11-29T19:30:37.409Z",
   "riotId": "Antimon#tilt",
   "platform": "tr1",
   "queues": {
+    "solo": {
+      "tier": "MASTER",
+      "division": "I",
+      "lp": 286,
+      "wins": 251,
+      "losses": 227,
+      "winrate": 53,
+      "hotStreak": false
+    },
     "flex": {
       "tier": "GRANDMASTER",
       "division": "I",
@@ -11,45 +20,36 @@
       "losses": 101,
       "winrate": 57,
       "hotStreak": false
-    },
-    "solo": {
-      "tier": "MASTER",
-      "division": "I",
-      "lp": 255,
-      "wins": 250,
-      "losses": 227,
-      "winrate": 52,
-      "hotStreak": false
     }
   },
   "recent": {
     "games": 20,
-    "wins": 9,
-    "losses": 11,
-    "winrate": 45,
-    "kills": 6,
-    "deaths": 7.2,
-    "assists": 8.2,
-    "kda": 1.97,
+    "wins": 10,
+    "losses": 10,
+    "winrate": 50,
+    "kills": 5.6,
+    "deaths": 7,
+    "assists": 8.7,
+    "kda": 2.06,
     "queue": "Ranked Solo/Duo"
   },
   "champions": [
     {
       "id": "Caitlyn",
       "name": "Caitlyn",
-      "games": 9,
+      "games": 8,
       "wins": 5,
-      "winrate": 56,
-      "kda": 1.96,
+      "winrate": 63,
+      "kda": 1.99,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Caitlyn.png"
     },
     {
       "id": "Karma",
       "name": "Karma",
-      "games": 6,
-      "wins": 3,
-      "winrate": 50,
-      "kda": 2.09,
+      "games": 7,
+      "wins": 4,
+      "winrate": 57,
+      "kda": 2.32,
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Karma.png"
     },
     {
