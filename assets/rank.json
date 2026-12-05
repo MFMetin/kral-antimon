@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:14:16.981Z",
+  "updatedAt": "2026-12-05T01:11:18.797Z",
   "riotId": "Antimon#tilt",
   "platform": "tr1",
   "queues": {
@@ -15,7 +15,7 @@
     "solo": {
       "tier": "MASTER",
       "division": "I",
-      "lp": 107,
+      "lp": 32,
       "wins": 251,
       "losses": 228,
       "winrate": 52,
