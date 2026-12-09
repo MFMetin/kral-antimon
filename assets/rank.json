@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-08T19:17:43.613Z",
+  "updatedAt": "2026-12-09T04:13:36.260Z",
   "riotId": "Antimon#tilt",
   "platform": "tr1",
   "queues": {
     "flex": {
       "tier": "GRANDMASTER",
       "division": "I",
-      "lp": 1143,
+      "lp": 1068,
       "wins": 133,
       "losses": 101,
       "winrate": 57,
@@ -41,7 +41,7 @@
       "wins": 5,
       "winrate": 63,
       "kda": 1.99,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Caitlyn.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Caitlyn.png"
     },
     {
       "id": "Karma",
@@ -50,7 +50,7 @@
       "wins": 4,
       "winrate": 50,
       "kda": 2.24,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Karma.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Karma.png"
     },
     {
       "id": "Ezreal",
@@ -59,7 +59,7 @@
       "wins": 0,
       "winrate": 0,
       "kda": 3.2,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ezreal.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ezreal.png"
     }
   ],
   "mastery": [
@@ -68,22 +68,22 @@
       "name": "Ezreal",
       "points": 532683,
       "level": 51,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ezreal.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ezreal.png"
     },
     {
       "id": "Caitlyn",
       "name": "Caitlyn",
       "points": 419131,
       "level": 41,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Caitlyn.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Caitlyn.png"
     },
     {
       "id": "Lucian",
       "name": "Lucian",
       "points": 380972,
       "level": 37,
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Lucian.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Lucian.png"
     }
   ],
-  "ddragonVersion": "16.23.1"
+  "ddragonVersion": "16.24.1"
 }
