@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-23T17:00:05.760Z",
+  "updatedAt": "2026-12-23T21:52:54.531Z",
   "riotId": "Antimon#tilt",
   "platform": "tr1",
   "queues": {
     "flex": {
-      "tier": "MASTER",
+      "tier": "DIAMOND",
       "division": "I",
-      "lp": 18,
+      "lp": 75,
       "wins": 133,
       "losses": 101,
       "winrate": 57,
